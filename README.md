@@ -1,6 +1,6 @@
 # Hi, I'm Beledarian 👋
 
-Builder building whatever seems fun and comes to mind. Specialized in agent orchestration and related tooling - but also interested in everything else. 
+Someone building whatever seems fun and comes to mind. Currently focused on agent orchestration and developer tooling, as well as local HPC — but curious about everything else.
 
 ---
 
