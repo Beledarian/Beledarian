@@ -1,6 +1,6 @@
 # Hi, I'm Beledarian 👋
 
-Someone building whatever seems fun and comes to mind. Currently focused on agent orchestration and developer tooling, as well as local HPC - but curious about everything else.
+Someone building whatever seems fun and comes to mind. Currently focused on agent orchestration and developer tooling, as well as local HPC with wgpu + Rust.
 
 🚀 Highlighted Public Work
 
